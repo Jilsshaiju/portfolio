@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jils Shaiju</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="spaceCanvas" aria-hidden="true"></canvas>
+    <div class="space-glow" aria-hidden="true"></div>
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+                <span>Jils Shaiju</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero position-relative d-flex align-items-center">
+            <div class="container py-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <div class="hero-badges reveal">
+                            <span class="badge-space"><i class="fas fa-microchip me-2" aria-hidden="true"></i>Electronics & Communication</span>
+                            <span class="badge-space"><i class="fas fa-satellite-dish me-2" aria-hidden="true"></i>Space Technology</span>
+                        </div>
+
+                        <h1 class="display-4 fw-bold mb-4 reveal">
+                            Hi, I'm <span class="text-gradient hero-typed" id="heroTyped" aria-label="Jils Shaiju"></span>
+                        </h1>
+                        <p class="lead mb-4 reveal">
+                            An Electronics and Communication Engineering student passionate about embedded systems, IoT, and robotics.
+I enjoy building practical solutions through hands-on projects and continuous learning.
+I’m especially fascinated by space technology and how electronics power satellites and exploration systems.
+I actively upskill through platforms like NPTEL, Coursera, and Infosys Springboard.
+Currently seeking opportunities to learn, innovate, and contribute to impactful tech projects
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 reveal">
+                            <a href="#contact" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane me-2" aria-hidden="true"></i>Get in Touch
+                            </a>
+                            <a href="#projects" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-rocket me-2" aria-hidden="true"></i>View Projects
+                            </a>
+                        </div>
+
+                        <div class="hero-stats mt-4 reveal">
+                            <div class="stat">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                                <div>
+                                    <div class="stat-value">Telemetry</div>
+                                    <div class="stat-label">Ground Station Simulator</div>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                                <div>
+                                    <div class="stat-value">Safety</div>
+                                    <div class="stat-label">KAAVAL AI (Digital Safety)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="profile-wrap reveal">
+                            <div class="orbit" aria-hidden="true"></div>
+                            <div class="profile-img">
+                                <img id="profilePreview" src="dp_portfolio.jpg" alt="Your profile photo" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="space-section">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">About</h2>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-5 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-user-astronaut"></i></span>
+                                    <h3 class="h5 mb-0">Profile</h3>
+                                </div>
+                                <p class="mb-3 text-muted">
+                                    I’m an Electronics and Communication student driven by curiosity in embedded systems, communication systems, and space technology.
+                                    I enjoy turning engineering concepts into practical working prototypes.
+                                </p>
+
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                                        <div>
+                                            <div class="info-label">Email</div>
+                                            <a class="info-link" href="mailto:jilsshaiju7373@gmail.com">jilsshaiju7373@gmail.com</a>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                        <div>
+                                            <div class="info-label">Phone</div>
+                                            <a class="info-link" href="tel:+919400878240">+91-9400878240</a>
+                                        </div>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-location-dot" aria-hidden="true"></i>
+                                        <div>
+                                            <div class="info-label">Home Town</div>
+                                            <div class="info-link">Thrissur</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex flex-wrap gap-2 mt-4">
+                                    <a href="#education" class="btn btn-primary btn-sm">
+                                        <i class="fas fa-graduation-cap me-2" aria-hidden="true"></i>Education
+                                    </a>
+                                    <a href="#certifications" class="btn btn-outline-light btn-sm">
+                                        <i class="fas fa-certificate me-2" aria-hidden="true"></i>Certifications
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-comet"></i></span>
+                                    <h3 class="h5 mb-0">Areas of Interest</h3>
+                                </div>
+                                <p class="text-muted mb-4">
+                                    Core electronics, communication systems, satellite communication, space technology, embedded systems, and artificial intelligence.
+                                </p>
+
+                                <div class="chips">
+                                    <span class="chip"><i class="fas fa-bolt me-2" aria-hidden="true"></i>Core Electronics</span>
+                                    <span class="chip"><i class="fas fa-wifi me-2" aria-hidden="true"></i>Communication Systems</span>
+                                    <span class="chip"><i class="fas fa-satellite me-2" aria-hidden="true"></i>Satellite Communication</span>
+                                    <span class="chip"><i class="fas fa-rocket me-2" aria-hidden="true"></i>Space Technology</span>
+                                    <span class="chip"><i class="fas fa-microchip me-2" aria-hidden="true"></i>Embedded Systems</span>
+                                    <span class="chip"><i class="fas fa-brain me-2" aria-hidden="true"></i>Artificial Intelligence</span>
+                                </div>
+
+                                <div class="callout mt-4">
+                                    <div class="callout-icon"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
+                                    <div>
+                                        <div class="callout-title">Design mindset</div>
+                                        <div class="callout-text">
+                                            I like to approach problems like mission planning: define requirements, model signals, prototype fast, and iterate with measurable results.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="space-section space-section-alt">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Skills</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-code"></i></span>
+                                    <h3 class="h5 mb-0">Languages</h3>
+                                </div>
+                                <div class="chips">
+                                    <span class="chip">Python</span>
+                                    <span class="chip">C</span>
+                                    <span class="chip">C++</span>
+                                    <span class="chip">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-laptop-code"></i></span>
+                                    <h3 class="h5 mb-0">Web</h3>
+                                </div>
+                                <div class="chips">
+                                    <span class="chip">HTML</span>
+                                    <span class="chip">CSS</span>
+                                    <span class="chip">Flask</span>
+                                    <span class="chip">Basics of React</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-microchip"></i></span>
+                                    <h3 class="h5 mb-0">Core</h3>
+                                </div>
+                                <div class="chips">
+                                    <span class="chip">Digital Electronics</span>
+                                    <span class="chip">Microcontrollers</span>
+                                    <span class="chip">Embedded Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-tools"></i></span>
+                                    <h3 class="h5 mb-0">Tools</h3>
+                                </div>
+                                <div class="chips">
+                                    <span class="chip"><i class="fab fa-github me-2" aria-hidden="true"></i>Git</span>
+                                    <span class="chip">VS Code</span>
+                                    <span class="chip">PyCharm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="space-section">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Projects</h2>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-6 reveal">
+                        <div class="card project-card h-100">
+                            <div class="project-image">
+                                <div class="project-art project-art--logic" aria-hidden="true"></div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="Project link"><i class="fas fa-link"></i></a>
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="GitHub link"><i class="fab fa-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 d-flex align-items-center gap-2">
+                                    <i class="fas fa-project-diagram text-primary" aria-hidden="true"></i>Code Converter Circuit
+                                </h3>
+                                <p class="card-text text-muted">
+                                    Designed a hardware circuit converting input into Binary, Gray Code, and Excess-3 using logic gates, strengthening digital design fundamentals.
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-primary">Logic Gates</span>
+                                    <span class="badge bg-primary">Digital Electronics</span>
+                                    <span class="badge bg-primary">Combinational Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-6 reveal">
+                        <div class="card project-card h-100">
+                            <div class="project-image">
+                                <div class="project-art project-art--embedded" aria-hidden="true"></div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="Project link"><i class="fas fa-link"></i></a>
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="GitHub link"><i class="fab fa-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 d-flex align-items-center gap-2">
+                                    <i class="fas fa-microchip text-primary" aria-hidden="true"></i>Adaptive Headlight System
+                                </h3>
+                                <p class="card-text text-muted">
+                                    Developed a sensor-based system to automatically adjust headlight intensity using a microcontroller, improving practical embedded systems knowledge.
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-primary">Microcontrollers</span>
+                                    <span class="badge bg-primary">Sensors</span>
+                                    <span class="badge bg-primary">Embedded Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-6 reveal">
+                        <div class="card project-card h-100">
+                            <div class="project-image">
+                                <div class="project-art project-art--ai" aria-hidden="true"></div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="Project link"><i class="fas fa-link"></i></a>
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="GitHub link"><i class="fab fa-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 d-flex align-items-center gap-2">
+                                    <i class="fas fa-brain text-primary" aria-hidden="true"></i>KAAVAL AI – Digital Safety Web App
+                                </h3>
+                                <p class="card-text text-muted">
+                                    Built an AI-based platform with bilingual (English & Malayalam) voice chatbot, browser extension, and awareness modules for digital safety.
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-primary">AI</span>
+                                    <span class="badge bg-primary">Voice Chatbot</span>
+                                    <span class="badge bg-primary">Web App</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-6 reveal">
+                        <div class="card project-card h-100">
+                            <div class="project-image">
+                                <div class="project-art project-art--sat" aria-hidden="true"></div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="Project link"><i class="fas fa-link"></i></a>
+                                        <a href="#" class="btn btn-light btn-sm" aria-label="GitHub link"><i class="fab fa-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 d-flex align-items-center gap-2">
+                                    <i class="fas fa-satellite-dish text-primary" aria-hidden="true"></i>Ground Station Simulator (Flask)
+                                </h3>
+                                <p class="card-text text-muted">
+                                    Created a Flask-based simulator to analyze satellite telemetry (TTL) data and extract key parameters for communication system understanding.
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-primary">Flask</span>
+                                    <span class="badge bg-primary">Python</span>
+                                    <span class="badge bg-primary">Satellite Telemetry</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="space-section space-section-alt">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Experience</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-trophy"></i></span>
+                                    <h3 class="h5 mb-0">Hackathon Highlights</h3>
+                                </div>
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-body">
+                                            <div class="timeline-title">2nd Place, Code of Duty</div>
+                                            <div class="timeline-subtitle">National Hackathon (NSSCE)</div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-body">
+                                            <div class="timeline-title">Runner Up, Robotrail Line Follower</div>
+                                            <div class="timeline-subtitle">SCTCE</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-muted mt-3 mb-0">
+                                    These experiences strengthened my ability to collaborate, iterate quickly, and build working engineering prototypes under time constraints.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-flask"></i></span>
+                                    <h3 class="h5 mb-0">Mission-style Engineering</h3>
+                                </div>
+                                <div class="grid-list">
+                                    <div class="grid-list-item">
+                                        <i class="fas fa-check-circle text-primary" aria-hidden="true"></i>
+                                        <span>Digital Electronics & logic-gate design</span>
+                                    </div>
+                                    <div class="grid-list-item">
+                                        <i class="fas fa-check-circle text-primary" aria-hidden="true"></i>
+                                        <span>Embedded systems with microcontrollers</span>
+                                    </div>
+                                    <div class="grid-list-item">
+                                        <i class="fas fa-check-circle text-primary" aria-hidden="true"></i>
+                                        <span>AI + web safety workflows</span>
+                                    </div>
+                                    <div class="grid-list-item">
+                                        <i class="fas fa-check-circle text-primary" aria-hidden="true"></i>
+                                        <span>Satellite telemetry simulation (Flask)</span>
+                                    </div>
+                                </div>
+                                <div class="mt-4">
+                                    <a href="#projects" class="btn btn-primary w-100">
+                                        <i class="fas fa-compass me-2" aria-hidden="true"></i>See Project Details
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="space-section">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Education</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <span class="icon-pill"><i class="fas fa-school"></i></span>
+                                    <h3 class="h5 mb-0">NSS College of Engineering</h3>
+                                </div>
+                                <div class="text-muted">2024 – 2028</div>
+                                <div class="mt-2 fw-semibold">Electronics & Communication Engineering</div>
+                                <div class="mt-2 text-muted">CGPA (till 3rd sem): 8.33/10.00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <span class="icon-pill"><i class="fas fa-school"></i></span>
+                                    <h3 class="h5 mb-0">St. Thomas HSS, Thrissur</h3>
+                                </div>
+                                <div class="text-muted">2022 – 2024</div>
+                                <div class="mt-2 text-muted">Percentage: 98.7</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <span class="icon-pill"><i class="fas fa-school"></i></span>
+                                    <h3 class="h5 mb-0">St. Joseph’s Model HSS, Thrissur</h3>
+                                </div>
+                                <div class="text-muted">2021 – 2022</div>
+                                <div class="mt-2 text-muted">State X: Full A+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="space-section space-section-alt">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Certifications</h2>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="cert-top">
+                                    <span class="icon-pill"><i class="fas fa-award"></i></span>
+                                    <h3 class="h5 mb-0">IBM SkillsBuild</h3>
+                                </div>
+                                <div class="mt-2 fw-semibold">AI Fundamentals</div>
+                                <div class="text-muted mt-2">Certification</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="cert-top">
+                                    <span class="icon-pill"><i class="fas fa-award"></i></span>
+                                    <h3 class="h5 mb-0">Intel</h3>
+                                </div>
+                                <div class="mt-2 fw-semibold">AI for All</div>
+                                <div class="text-muted mt-2">Certification</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="cert-top">
+                                    <span class="icon-pill"><i class="fas fa-award"></i></span>
+                                    <h3 class="h5 mb-0">NPTEL</h3>
+                                </div>
+                                <div class="mt-2 fw-semibold">Introduction to IoT</div>
+                                <div class="text-muted mt-2">Certification</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="space-section">
+            <div class="container py-5">
+                <h2 class="section-title text-center mb-5 reveal">Contact</h2>
+
+                <div class="row justify-content-center g-4">
+                    <div class="col-lg-7 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <form class="contact-form">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <div class="form-floating">
+                                                <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                                                <label for="name">Your Name</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-floating">
+                                                <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                                                <label for="email">Your Email</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-floating">
+                                                <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+                                                <label for="subject">Subject</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-floating">
+                                                <textarea class="form-control" id="message" placeholder="Your Message" style="height: 150px" required></textarea>
+                                                <label for="message">Your Message</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 text-center">
+                                            <button type="submit" class="btn btn-primary btn-lg">
+                                                <i class="fas fa-paper-plane me-2" aria-hidden="true"></i>Send Message
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 reveal">
+                        <div class="glass-card h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="icon-pill"><i class="fas fa-share-nodes"></i></span>
+                                    <h3 class="h5 mb-0">Direct Links</h3>
+                                </div>
+
+                                <div class="contact-chips mb-3">
+                                    <a class="contact-chip" href="mailto:jilsshaiju7373@gmail.com">
+                                        <i class="fas fa-envelope me-2" aria-hidden="true"></i>Email
+                                    </a>
+                                    <a class="contact-chip" href="tel:+919400878240">
+                                        <i class="fas fa-phone-alt me-2" aria-hidden="true"></i>Call
+                                    </a>
+                                    <a class="contact-chip" href="https://www.linkedin.com/in/jilsshaiju/" target="_blank" rel="noreferrer">
+                                        <i class="fab fa-linkedin me-2" aria-hidden="true"></i>LinkedIn
+                                    </a>
+                                    <a class="contact-chip" href="https://github.com/Jilsshaiju" target="_blank" rel="noreferrer">
+                                        <i class="fab fa-github me-2" aria-hidden="true"></i>GitHub
+                                    </a>
+                                </div>
+
+                                <div class="mt-4">
+                                    <div class="text-muted small mb-2">Quick note</div>
+                                    <div class="callout callout--mini">
+                                        <div class="callout-icon"><i class="fas fa-radar" aria-hidden="true"></i></div>
+                                        <div>
+                                            <div class="callout-title">Space-ready collaboration</div>
+                                            <div class="callout-text">
+                                                I’m interested in projects involving embedded systems, communication, telemetry, and AI-assisted safety.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="social-links text-start mt-4">
+                                    <a href="https://github.com/Jilsshaiju" class="social-link me-3" data-bs-toggle="tooltip" title="GitHub" target="_blank" rel="noreferrer"><i class="fab fa-github fa-2x"></i></a>
+                                    <a href="https://www.linkedin.com/in/jilsshaiju/" class="social-link me-3" data-bs-toggle="tooltip" title="LinkedIn" target="_blank" rel="noreferrer"><i class="fab fa-linkedin fa-2x"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Jils Shaiju. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
